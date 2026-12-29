@@ -1,0 +1,37 @@
+/* WINGI official channel — variant only */
+.yt-teaser{background:#f2f5ee;padding:clamp(3rem,7vw,6rem) 0}
+.yt-teaser-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,5vw,4rem);align-items:center}
+.yt-teaser h2,.yt-page h1{color:#1e5a4b;line-height:1.1;margin:.55rem 0 1rem}
+.yt-teaser p:not(.eyebrow),.yt-intro{max-width:55ch;font-size:1.05rem;line-height:1.65}
+.yt-teaser .eyebrow,.yt-page .eyebrow{color:#1e5a4b}
+.yt-link{display:inline-flex;align-items:center;gap:.6rem;text-decoration:none;background:#1e5a4b;color:white;border-radius:999px;padding:.8rem 1.3rem;font-weight:750;min-height:44px}
+.yt-link:hover{background:#463425;color:white}
+.yt-link svg{width:20px;height:20px;flex:none}
+.yt-poster{background:linear-gradient(135deg,#1e5a4b,#126052);aspect-ratio:16/9;display:grid;place-items:center;position:relative;border-radius:22px;overflow:hidden;isolation:isolate;color:white;text-align:center;padding:1rem;box-shadow:0 16px 35px #1e5a4b26}
+.yt-poster::before,.yt-poster::after{content:"";position:absolute;border:3px solid #cec224;border-radius:45%;width:75%;height:110%;transform:rotate(-34deg);z-index:-1;pointer-events:none}
+.yt-poster::before{left:-48%;bottom:-52%}.yt-poster::after{right:-48%;top:-52%}
+.yt-poster img{width:min(140px,36%);height:auto;margin:0 auto .8rem;display:block}
+.yt-poster-content{width:100%}
+.yt-badge{display:grid;place-items:center;width:62px;height:48px;border-radius:16px;background:#ffb627;color:#1e5a4b;margin:.7rem auto;box-shadow:0 7px 0 #b57e20,0 12px 20px #0002;transform:rotate(-4deg)}
+.yt-badge svg{width:26px;height:26px}
+.yt-poster strong{font-size:clamp(1rem,3vw,1.5rem);display:block}
+.yt-page{padding:clamp(2.5rem,6vw,5rem) 0;max-width:1000px}
+.yt-page h1{font-size:clamp(2.35rem,6vw,4.5rem);letter-spacing:-.045em}
+.yt-main-card{margin-top:2rem;background:#f2f5ee;border-radius:26px;padding:clamp(.8rem,3vw,1.75rem)}
+.yt-main-card h2{font-size:clamp(1.4rem,3vw,2.2rem);margin:.25rem 0 1rem;color:#1e5a4b}
+.yt-player{aspect-ratio:16/9;min-height:200px;border-radius:20px;overflow:hidden;position:relative;background:#1e5a4b}
+.yt-player .yt-poster{height:100%;aspect-ratio:auto;min-height:200px;padding:1rem}
+.yt-player iframe{border:0;width:100%;height:100%;display:block}
+.yt-player button{border:0;border-radius:999px;background:#ffb627;color:#1e5a4b;font:inherit;font-weight:800;cursor:pointer;padding:.72rem 1.1rem;min-height:44px;margin-top:.65rem}
+.yt-player button:hover{background:#fff}
+.yt-player button:focus-visible,.yt-link:focus-visible{outline:3px solid #c0532e;outline-offset:3px}
+.yt-meta{font-size:.96rem;line-height:1.55;margin:.85rem 0;color:#463425}
+.yt-actions{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-top:1.35rem}
+.yt-action-secondary{color:#1e5a4b;text-decoration:underline;text-underline-offset:3px;font-weight:700}
+.home .brand-header .nav-youtube{grid-column:auto;grid-row:auto}
+.yt-home-link{color:inherit}
+@media(max-width:850px){.home .brand-header .nav-left{gap:.35rem}.home .brand-header .nav-info{padding-inline:.65rem}.yt-teaser-grid{gap:1.25rem}}
+@media(max-width:670px){.yt-teaser-grid{grid-template-columns:1fr;text-align:center}.yt-teaser .yt-poster{order:-1}.yt-teaser p{margin-inline:auto}.home .brand-header .nav-left{display:grid;grid-template-columns:auto;gap:.25rem}.home .brand-header .nav-left .nav-project{display:none!important}.home .brand-header .nav-youtube{display:inline-flex!important;min-height:40px;align-items:center}.yt-page .yt-actions{flex-direction:column;align-items:flex-start}.yt-main-card{border-radius:18px}.yt-player{border-radius:14px}.yt-player .yt-poster img{width:100px}.yt-page .yt-poster strong{font-size:1rem}}
+@media(max-width:360px){.yt-player .yt-poster img{width:86px;margin-bottom:.4rem}.yt-player .yt-poster button{padding:.55rem .85rem;font-size:.88rem}.yt-player .yt-poster strong{font-size:.92rem}}
+
+.yt-player{width:100%;min-width:0}.yt-player .yt-poster{width:100%;min-width:0}.yt-player button{max-width:100%;white-space:normal}
