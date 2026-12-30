@@ -117,3 +117,25 @@
 /* Keep the full policy title on one line whenever it fits the column. */
 .legal-page p a,.review-bottom .fine a{display:inline-block;max-width:100%;overflow-wrap:anywhere}
 .legal-links a,.legal-back{display:inline-flex;min-height:44px;align-items:center}
+
+/* 30 December review: editorial hierarchy, separation and social icons. */
+.home main > :is(.review-purpose,.speaker-section,.review-self,.formats,.yt-teaser){position:relative}
+.home main > :is(.speaker-section,.review-self,.formats,.yt-teaser)::before{
+ content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);
+ width:min(1180px,calc(100% - 5rem));height:1px;background:rgba(192,83,46,.42);pointer-events:none;
+}
+.home main > :is(.speaker-section,.formats)::before{width:100%}
+.home .formats{padding-top:clamp(3rem,6vw,5.5rem)}
+.home .review-purpose .eyebrow{justify-content:center;color:var(--green);margin:0 0 .8rem}
+.home .review-purpose .eyebrow span{background:var(--clay)}
+.home .speaker-heading .eyebrow,.home .formats>.eyebrow{color:var(--green);font-size:.8rem;font-weight:780;letter-spacing:.125em;line-height:1.4;margin:0 0 .8rem}
+.home .review-purpose .eyebrow,.home .speaker-heading .eyebrow,.home .formats>.eyebrow{text-transform:uppercase}
+.home main>.review-bottom{border-top:1px solid rgba(192,83,46,.42)}
+.home .footer-links .social-links{gap:.5rem}
+.home .social-links a{width:44px;height:44px;min-width:44px;min-height:44px;padding:0;justify-content:center;border-radius:50%;flex:none}
+.home .social-links svg{width:22px;height:22px;display:block;flex:none}
+@media(max-width:670px){
+ .home main > :is(.review-self,.yt-teaser)::before{width:calc(100% - 2rem)}
+ .home .formats>.eyebrow{justify-content:center}
+ .home .social-links a{padding:0}
+}
